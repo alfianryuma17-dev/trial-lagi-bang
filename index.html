@@ -1,0 +1,26 @@
+<body>
+
+  <div id="gameWrapper">
+
+    <canvas id="gameCanvas"></canvas>
+
+    <video id="endingVideo" width="300" style="display:none;" playsinline>
+      <source src="https://raw.githubusercontent.com/alfianryuma17-dev/lagu-rafita/main/Video_Animasi_Karakter_Berpelukan.mp4" type="video/mp4">
+    </video>
+
+    <div id="controls">
+      <button onclick="move('up')">⬆️</button><br>
+      <button onclick="move('left')">⬅️</button>
+      <button onclick="move('down')">⬇️</button>
+      <button onclick="move('right')">➡️</button>
+    </div>
+
+    <button id="actionBtn" onclick="triggerVideo()" style="display:none;">
+  💖 Lanjut
+</button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>

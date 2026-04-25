@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #fdf4f7;
+
+  display: flex;
+  justify-content: center;
+  align-items: center; /* 🔥 bikin tengah vertikal */
+}
+
+/* wrapper */
+#gameWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 🔥 center horizontal */
+}
+
+/* canvas */
+#gameCanvas {
+  width: 300px;
+  height: 300px;
+  display: block;
+}
+
+/* controls */
+#controls {
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* tombol */
+#controls button {
+  font-size: 20px;
+  padding: 12px 16px;
+  margin: 5px;
+  border-radius: 12px;
+  border: none;
+  background: #f8cdd4;
+}
+
+#actionBtn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #ff8fb1;
+  color: white;
+}
